@@ -1,44 +1,91 @@
 
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
-class Timer {
-    // declare variables
-    int userInput;
-    int seconds, minutes, hours;
-
+class TimeConverter {
 public:
-    // use the constructor
-    Timer(int seconds) {
-        this->userInput = seconds;
+
+    // Con total seconds into HH:MM:SS
+    void secondsToTime(long long totalSeconds) {
+        long long hours = totalSeconds / 3600;
+        long long minutes = (totalSeconds % 3600) / 60;
+        long long seconds = totalSeconds % 60;
+
+        cout << "\nHH:MM:SS => "
+             << hours << ":"
+             << setw(2) << setfill('0') << minutes << ":"
+             << setw(2) << setfill('0') << seconds << endl;
     }
 
-    // main logic
-    void convertTime() {
-        this->minutes = this->userInput / 60;
-        this->seconds = this->userInput % 60;
-        this->hours = this->minutes / 60;
-        this->minutes = this->minutes % 60;
-    }
+    // Con HH:MM:SS tot seconds
+    void timeToSeconds(long long hours, int minutes, int seconds) {
+        long long totalSeconds =
+            (hours * 3600) + (minutes * 60) + seconds;
 
-    void printTime() {
-        cout << "HH:MM:SS : "
-             << this->hours << " : "
-             << this->minutes << " : "
-             << this->seconds << endl;
+        cout << "\nTotal seconds: " << totalSeconds << endl;
     }
 };
 
 int main() {
-    int seconds;
+    TimeConverter converter;
+    int choice;
 
-    cout << "Enter total seconds: ";
-    cin >> seconds;
+    do {
+        cout << "\n========== TIME CONVERTER ==========\n";
+        cout << "1. Convert Seconds to HH:MM:SS\n";
+        cout << "2. Convert HH:MM:SS to Seconds\n";
+        cout << "3. Exit\n";
+        cout << "Enter your choice: ";
+        cin >> choice;
 
-    Timer t1(seconds);
+        switch (choice) {
 
-    t1.convertTime();
-    t1.printTime();
+            case 1: {
+                long long totalSeconds;
+
+                cout << "Enter total seconds: ";
+                cin >> totalSeconds;
+
+                if (totalSeconds < 0) {
+                    cout << "Invalid input! Seconds cannot be negative.\n";
+                } else {
+                    converter.secondsToTime(totalSeconds);
+                }
+                break;
+            }
+
+            case 2: {
+                long long hours;
+                int minutes, seconds;
+
+                cout << "Enter hours: ";
+                cin >> hours;
+
+                cout << "Enter minutes: ";
+                cin >> minutes;
+
+                cout << "Enter seconds: ";
+                cin >> seconds;
+
+                if (hours < 0 || minutes < 0 || minutes > 59 ||
+                    seconds < 0 || seconds > 59) {
+                    cout << "Invalid time! Please enter valid values.\n";
+                } else {
+                    converter.timeToSeconds(hours, minutes, seconds);
+                }
+                break;
+            }
+
+            case 3:
+                cout << "Thank you for using Time Converter!\n";
+                break;
+
+            default:
+                cout << "Invalid choice! Please try again.\n";
+        }
+
+    } while (choice != 3);
 
     return 0;
-};
+}
