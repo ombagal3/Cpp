@@ -37,7 +37,7 @@ g++ -std=c++11 main.cpp -o railway.exe
 railway.exe
 ```
 
-### Linux / macOS
+/ macOS
 
 ```bash
 g++ -std=c++11 main.cpp -o railway
