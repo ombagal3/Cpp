@@ -12,6 +12,7 @@ private:
     string accountHolderName;
     double balance;
 
+
 protected:
     // Derived classes can update the balance after applying their own rules.
     void updateBalance(double newBalance) {
