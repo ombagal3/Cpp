@@ -75,22 +75,4 @@ g++ -std=c++11 main.cpp -o library
 
 ## Output Screenshots
 
-After running the program, capture screenshots of the actual console output and add them to a folder named `screenshots`.
-
-Then add the following images to this README (update the filenames if needed):
-
-### Main Menu
-
-![Main Menu](screenshots/menu.png)
-
-### Add and Display Items
-
-![Add and Display Items](screenshots/add-and-display.png)
-
-### Checkout and Return
-
-![Checkout and Return](screenshots/checkout-return.png)
-
-## Author
-
-Add your name here.
+<img width="501" height="443" alt="image" src="https://github.com/user-attachments/assets/0cf26220-fc40-47fd-a6c1-ca3339ad5a53" />
