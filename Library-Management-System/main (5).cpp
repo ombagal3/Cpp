@@ -10,6 +10,7 @@ using namespace std;
 const int MAX_ITEMS = 100;
 
 // Abstract base class
+
 class LibraryItem {
 private:
     string title;
