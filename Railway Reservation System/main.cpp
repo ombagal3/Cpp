@@ -12,6 +12,7 @@ private:
     char trainTime[10];
     static int trainCount;
 
+
 public:
     Train() {
         trainNumber = 0;
