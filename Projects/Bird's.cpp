@@ -1,14 +1,14 @@
 #include <iostream>
 using namespace std;
 
-// Abstract base class
+
 class Animal {
 public:
-    // Pure virtual functions
+   
     virtual void sound() const = 0;
     virtual void move() const = 0;
 
-    // Virtual destructor ensures proper cleanup of derived objects
+
     virtual ~Animal() {}
 };
 
