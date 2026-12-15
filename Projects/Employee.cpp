@@ -9,7 +9,7 @@ private:
     string designation;
 
 public:
-    // Public Setters
+ 
     void setName(const string& empName) {
         name = empName;
     }
@@ -26,7 +26,7 @@ public:
         designation = empDesignation;
     }
 
-    // Public Getters
+
     string getName() const {
         return name;
     }
