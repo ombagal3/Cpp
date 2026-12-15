@@ -9,7 +9,7 @@ private:
     double area;
 
 protected:
-    // Protected helper so derived classes can update the private area
+    
     void setArea(double a) {
         area = a;
     }
@@ -29,7 +29,7 @@ public:
         return area;
     }
 
-    // Pure virtual function enforces abstraction
+
     virtual void calculateArea() = 0;
 
     virtual ~Shape() {}
