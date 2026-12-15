@@ -30,7 +30,7 @@ public:
 
     virtual void calculateArea() = 0;
 
-    // Virtual function for runtime polymorphism
+
     virtual void display() const {
         cout << "Shape Color: " << color << ", Area: " << area << endl;
     }
