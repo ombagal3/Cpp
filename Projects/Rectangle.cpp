@@ -7,7 +7,7 @@ private:
     double width;
 
 public:
-    // Setters
+  
     void setLength(double l) {
         length = (l > 0) ? l : 0;
     }
@@ -16,7 +16,7 @@ public:
         width = (w > 0) ? w : 0;
     }
 
-    // Getters
+
     double getLength() const {
         return length;
     }
@@ -25,7 +25,7 @@ public:
         return width;
     }
 
-    // Method to calculate area
+  
     double calculateArea() const {
         return length * width;
     }
