@@ -12,6 +12,7 @@ private:
     char destination[50];
     char trainTime[10];
     static int trainCount;
+
 public:
     Train() {
         trainNumber = 0;
